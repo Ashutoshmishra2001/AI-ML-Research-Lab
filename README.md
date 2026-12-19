@@ -8,7 +8,12 @@ The goal is to connect current research with engineering practice: understand th
 
 | Date | Article | Topics |
 |---|---|---|
+| 19 Dec 2026 | [The Hidden Memory Cost of Long-Context LLMs: Understanding the KV Cache](articles/understanding-kv-cache-llm-inference.md) | Transformers, KV cache, inference optimization, Python |
 | 18 Dec 2026 | [Beyond Accuracy: Evaluating AI Agents for Production](articles/beyond-accuracy-agent-evaluation.md) | Agent evaluation, reliability, metrics, Python |
+
+## Practical examples
+
+- [KV-cache memory calculator](examples/kv_cache_budget.py) — estimate theoretical memory use at different context lengths, precisions, and concurrency levels.
 
 ## Research themes
 
